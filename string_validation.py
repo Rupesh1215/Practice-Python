@@ -15,3 +15,6 @@ print(num.isnumeric())
 
 num = "123456789o"
 print(num.isnumeric()) # False because of "o"
+
+num = "3.12"
+print(num.isnumeric()) # Float
